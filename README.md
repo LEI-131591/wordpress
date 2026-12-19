@@ -1,40 +1,40 @@
-\# Projeto WordPress
+# Projeto WordPress
 
 
 
-\## Descrição
+## Descrição
 
 Projeto desenvolvido no âmbito da Ficha Laboratorial nº 6 de Engenharia de Software.
 
 
 
-\## Acesso ao WordPress
+## Acesso ao WordPress
 
-\- Site: http://localhost
+- Site: http://localhost
 
-\- Administração: http://localhost/wp-admin/
+- Administração: http://localhost/wp-admin/
 
-\- Porta: 80
-
-
-
-\## Base de dados
-
-\- Sistema: MySQL
-
-\- Base de dados: wordpress
-
-\- Backup: db/backup.sql
+- Porta: 80
 
 
 
-\## Estrutura
+## Base de dados
 
-\- docker-compose.yml – configuração dos contentores.
+- Sistema: MySQL
 
-\- db/backup.sql – cópia de segurança da base de dados.
+- Base de dados: wordpress
 
-\- wp-content/ – temas, plugins e uploads do WordPress.
+- Backup: db/backup.sql
+
+
+
+## Estrutura
+
+- docker-compose.yml – configuração dos contentores.
+
+- db/backup.sql – cópia de segurança da base de dados.
+
+- wp-content/ – temas, plugins e uploads do WordPress.
 
 
 
